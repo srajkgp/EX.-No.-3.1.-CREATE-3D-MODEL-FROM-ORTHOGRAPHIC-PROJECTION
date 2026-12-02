@@ -42,6 +42,6 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 ![image](https://github.com/srajkgp/EX.-No.-3.1.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/main/ex3.PNG)
-![PDF](https://github.com/srajkgp/EX.-No.-3.1.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/main/Arshini%20EX%203.1.pdf)
+!(PDF)(https://github.com/srajkgp/EX.-No.-3.1.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/main/Arshini%20EX%203.1.pdf)
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
